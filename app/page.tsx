@@ -467,7 +467,7 @@ export default function Home() {
       <p>
   📸 Instagram:{" "}
   <a
-    href="https://www.instagram.com/growthforge.nn/"
+    href="https://www.instagram.com/growthforge.inn?igsh=MWM3ejVzOTg4dXJsOQ=="
     target="_blank"
     className="text-pink-400 hover:underline"
   >
